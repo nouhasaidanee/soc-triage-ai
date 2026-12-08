@@ -1,0 +1,880 @@
+[
+  {
+    "id": "173365000001.1001",
+    "timestamp": "2026-12-08T09:00:00.000+0100",
+    "rule": {
+      "id": "5760",
+      "level": 5,
+      "description": "sshd: authentication failed.",
+      "groups": [
+        "syslog",
+        "sshd",
+        "authentication_failed"
+      ],
+      "mitre": {
+        "id": [
+          "T1110.001"
+        ],
+        "tactic": [
+          "Credential Access"
+        ],
+        "technique": [
+          "Password Guessing"
+        ]
+      }
+    },
+    "agent": {
+      "id": "001",
+      "name": "srv-portail-patients",
+      "ip": "10.10.20.10"
+    },
+    "manager": {
+      "name": "wazuh-manager"
+    },
+    "data": {
+      "srcip": "185.220.101.47",
+      "srcport": "40000",
+      "dstuser": "root"
+    },
+    "location": "/var/log/auth.log"
+  },
+  {
+    "id": "173365000002.1002",
+    "timestamp": "2026-12-08T09:00:04.000+0100",
+    "rule": {
+      "id": "5760",
+      "level": 5,
+      "description": "sshd: authentication failed.",
+      "groups": [
+        "syslog",
+        "sshd",
+        "authentication_failed"
+      ],
+      "mitre": {
+        "id": [
+          "T1110.001"
+        ],
+        "tactic": [
+          "Credential Access"
+        ],
+        "technique": [
+          "Password Guessing"
+        ]
+      }
+    },
+    "agent": {
+      "id": "001",
+      "name": "srv-portail-patients",
+      "ip": "10.10.20.10"
+    },
+    "manager": {
+      "name": "wazuh-manager"
+    },
+    "data": {
+      "srcip": "185.220.101.47",
+      "srcport": "40001",
+      "dstuser": "root"
+    },
+    "location": "/var/log/auth.log"
+  },
+  {
+    "id": "173365000003.1003",
+    "timestamp": "2026-12-08T09:00:08.000+0100",
+    "rule": {
+      "id": "5760",
+      "level": 5,
+      "description": "sshd: authentication failed.",
+      "groups": [
+        "syslog",
+        "sshd",
+        "authentication_failed"
+      ],
+      "mitre": {
+        "id": [
+          "T1110.001"
+        ],
+        "tactic": [
+          "Credential Access"
+        ],
+        "technique": [
+          "Password Guessing"
+        ]
+      }
+    },
+    "agent": {
+      "id": "001",
+      "name": "srv-portail-patients",
+      "ip": "10.10.20.10"
+    },
+    "manager": {
+      "name": "wazuh-manager"
+    },
+    "data": {
+      "srcip": "185.220.101.47",
+      "srcport": "40002",
+      "dstuser": "root"
+    },
+    "location": "/var/log/auth.log"
+  },
+  {
+    "id": "173365000004.1004",
+    "timestamp": "2026-12-08T09:00:12.000+0100",
+    "rule": {
+      "id": "5760",
+      "level": 5,
+      "description": "sshd: authentication failed.",
+      "groups": [
+        "syslog",
+        "sshd",
+        "authentication_failed"
+      ],
+      "mitre": {
+        "id": [
+          "T1110.001"
+        ],
+        "tactic": [
+          "Credential Access"
+        ],
+        "technique": [
+          "Password Guessing"
+        ]
+      }
+    },
+    "agent": {
+      "id": "001",
+      "name": "srv-portail-patients",
+      "ip": "10.10.20.10"
+    },
+    "manager": {
+      "name": "wazuh-manager"
+    },
+    "data": {
+      "srcip": "185.220.101.47",
+      "srcport": "40003",
+      "dstuser": "root"
+    },
+    "location": "/var/log/auth.log"
+  },
+  {
+    "id": "173365000005.1005",
+    "timestamp": "2026-12-08T09:00:16.000+0100",
+    "rule": {
+      "id": "5760",
+      "level": 5,
+      "description": "sshd: authentication failed.",
+      "groups": [
+        "syslog",
+        "sshd",
+        "authentication_failed"
+      ],
+      "mitre": {
+        "id": [
+          "T1110.001"
+        ],
+        "tactic": [
+          "Credential Access"
+        ],
+        "technique": [
+          "Password Guessing"
+        ]
+      }
+    },
+    "agent": {
+      "id": "001",
+      "name": "srv-portail-patients",
+      "ip": "10.10.20.10"
+    },
+    "manager": {
+      "name": "wazuh-manager"
+    },
+    "data": {
+      "srcip": "185.220.101.47",
+      "srcport": "40004",
+      "dstuser": "root"
+    },
+    "location": "/var/log/auth.log"
+  },
+  {
+    "id": "173365000006.1006",
+    "timestamp": "2026-12-08T09:00:20.000+0100",
+    "rule": {
+      "id": "5760",
+      "level": 5,
+      "description": "sshd: authentication failed.",
+      "groups": [
+        "syslog",
+        "sshd",
+        "authentication_failed"
+      ],
+      "mitre": {
+        "id": [
+          "T1110.001"
+        ],
+        "tactic": [
+          "Credential Access"
+        ],
+        "technique": [
+          "Password Guessing"
+        ]
+      }
+    },
+    "agent": {
+      "id": "001",
+      "name": "srv-portail-patients",
+      "ip": "10.10.20.10"
+    },
+    "manager": {
+      "name": "wazuh-manager"
+    },
+    "data": {
+      "srcip": "185.220.101.47",
+      "srcport": "40005",
+      "dstuser": "root"
+    },
+    "location": "/var/log/auth.log"
+  },
+  {
+    "id": "173365000007.1007",
+    "timestamp": "2026-12-08T09:00:24.000+0100",
+    "rule": {
+      "id": "5760",
+      "level": 5,
+      "description": "sshd: authentication failed.",
+      "groups": [
+        "syslog",
+        "sshd",
+        "authentication_failed"
+      ],
+      "mitre": {
+        "id": [
+          "T1110.001"
+        ],
+        "tactic": [
+          "Credential Access"
+        ],
+        "technique": [
+          "Password Guessing"
+        ]
+      }
+    },
+    "agent": {
+      "id": "001",
+      "name": "srv-portail-patients",
+      "ip": "10.10.20.10"
+    },
+    "manager": {
+      "name": "wazuh-manager"
+    },
+    "data": {
+      "srcip": "185.220.101.47",
+      "srcport": "40006",
+      "dstuser": "root"
+    },
+    "location": "/var/log/auth.log"
+  },
+  {
+    "id": "173365000008.1008",
+    "timestamp": "2026-12-08T09:00:28.000+0100",
+    "rule": {
+      "id": "5760",
+      "level": 5,
+      "description": "sshd: authentication failed.",
+      "groups": [
+        "syslog",
+        "sshd",
+        "authentication_failed"
+      ],
+      "mitre": {
+        "id": [
+          "T1110.001"
+        ],
+        "tactic": [
+          "Credential Access"
+        ],
+        "technique": [
+          "Password Guessing"
+        ]
+      }
+    },
+    "agent": {
+      "id": "001",
+      "name": "srv-portail-patients",
+      "ip": "10.10.20.10"
+    },
+    "manager": {
+      "name": "wazuh-manager"
+    },
+    "data": {
+      "srcip": "185.220.101.47",
+      "srcport": "40007",
+      "dstuser": "root"
+    },
+    "location": "/var/log/auth.log"
+  },
+  {
+    "id": "173365000009.1009",
+    "timestamp": "2026-12-08T09:00:32.000+0100",
+    "rule": {
+      "id": "5760",
+      "level": 5,
+      "description": "sshd: authentication failed.",
+      "groups": [
+        "syslog",
+        "sshd",
+        "authentication_failed"
+      ],
+      "mitre": {
+        "id": [
+          "T1110.001"
+        ],
+        "tactic": [
+          "Credential Access"
+        ],
+        "technique": [
+          "Password Guessing"
+        ]
+      }
+    },
+    "agent": {
+      "id": "001",
+      "name": "srv-portail-patients",
+      "ip": "10.10.20.10"
+    },
+    "manager": {
+      "name": "wazuh-manager"
+    },
+    "data": {
+      "srcip": "185.220.101.47",
+      "srcport": "40008",
+      "dstuser": "root"
+    },
+    "location": "/var/log/auth.log"
+  },
+  {
+    "id": "173365000010.1010",
+    "timestamp": "2026-12-08T09:00:36.000+0100",
+    "rule": {
+      "id": "5760",
+      "level": 5,
+      "description": "sshd: authentication failed.",
+      "groups": [
+        "syslog",
+        "sshd",
+        "authentication_failed"
+      ],
+      "mitre": {
+        "id": [
+          "T1110.001"
+        ],
+        "tactic": [
+          "Credential Access"
+        ],
+        "technique": [
+          "Password Guessing"
+        ]
+      }
+    },
+    "agent": {
+      "id": "001",
+      "name": "srv-portail-patients",
+      "ip": "10.10.20.10"
+    },
+    "manager": {
+      "name": "wazuh-manager"
+    },
+    "data": {
+      "srcip": "185.220.101.47",
+      "srcport": "40009",
+      "dstuser": "root"
+    },
+    "location": "/var/log/auth.log"
+  },
+  {
+    "id": "173365000011.1011",
+    "timestamp": "2026-12-08T09:00:40.000+0100",
+    "rule": {
+      "id": "5760",
+      "level": 5,
+      "description": "sshd: authentication failed.",
+      "groups": [
+        "syslog",
+        "sshd",
+        "authentication_failed"
+      ],
+      "mitre": {
+        "id": [
+          "T1110.001"
+        ],
+        "tactic": [
+          "Credential Access"
+        ],
+        "technique": [
+          "Password Guessing"
+        ]
+      }
+    },
+    "agent": {
+      "id": "001",
+      "name": "srv-portail-patients",
+      "ip": "10.10.20.10"
+    },
+    "manager": {
+      "name": "wazuh-manager"
+    },
+    "data": {
+      "srcip": "185.220.101.47",
+      "srcport": "40010",
+      "dstuser": "root"
+    },
+    "location": "/var/log/auth.log"
+  },
+  {
+    "id": "173365000012.1012",
+    "timestamp": "2026-12-08T09:00:44.000+0100",
+    "rule": {
+      "id": "5760",
+      "level": 5,
+      "description": "sshd: authentication failed.",
+      "groups": [
+        "syslog",
+        "sshd",
+        "authentication_failed"
+      ],
+      "mitre": {
+        "id": [
+          "T1110.001"
+        ],
+        "tactic": [
+          "Credential Access"
+        ],
+        "technique": [
+          "Password Guessing"
+        ]
+      }
+    },
+    "agent": {
+      "id": "001",
+      "name": "srv-portail-patients",
+      "ip": "10.10.20.10"
+    },
+    "manager": {
+      "name": "wazuh-manager"
+    },
+    "data": {
+      "srcip": "185.220.101.47",
+      "srcport": "40011",
+      "dstuser": "root"
+    },
+    "location": "/var/log/auth.log"
+  },
+  {
+    "id": "173365000013.1013",
+    "timestamp": "2026-12-08T09:00:50.000+0100",
+    "rule": {
+      "id": "5763",
+      "level": 10,
+      "description": "sshd: brute force trying to get access to the system. Authentication failed.",
+      "groups": [
+        "syslog",
+        "sshd",
+        "authentication_failures"
+      ],
+      "mitre": {
+        "id": [
+          "T1110"
+        ],
+        "tactic": [
+          "Credential Access"
+        ],
+        "technique": [
+          "Brute Force"
+        ]
+      }
+    },
+    "agent": {
+      "id": "001",
+      "name": "srv-portail-patients",
+      "ip": "10.10.20.10"
+    },
+    "manager": {
+      "name": "wazuh-manager"
+    },
+    "data": {
+      "srcip": "185.220.101.47",
+      "dstuser": "root"
+    },
+    "location": "/var/log/auth.log"
+  },
+  {
+    "id": "173365000014.1014",
+    "timestamp": "2026-12-08T09:05:00.000+0100",
+    "rule": {
+      "id": "31103",
+      "level": 7,
+      "description": "SQL injection attempt.",
+      "groups": [
+        "web",
+        "accesslog",
+        "attack",
+        "sql_injection"
+      ],
+      "mitre": {
+        "id": [
+          "T1190"
+        ],
+        "tactic": [
+          "Initial Access"
+        ],
+        "technique": [
+          "Exploit Public-Facing Application"
+        ]
+      }
+    },
+    "agent": {
+      "id": "001",
+      "name": "srv-portail-patients",
+      "ip": "10.10.20.10"
+    },
+    "manager": {
+      "name": "wazuh-manager"
+    },
+    "data": {
+      "srcip": "45.155.205.233",
+      "url": "/patients?id=1' OR '1'='1",
+      "id": "200"
+    },
+    "location": "/var/log/auth.log"
+  },
+  {
+    "id": "173365000015.1015",
+    "timestamp": "2026-12-08T09:05:20.000+0100",
+    "rule": {
+      "id": "31103",
+      "level": 7,
+      "description": "SQL injection attempt.",
+      "groups": [
+        "web",
+        "accesslog",
+        "attack",
+        "sql_injection"
+      ],
+      "mitre": {
+        "id": [
+          "T1190"
+        ],
+        "tactic": [
+          "Initial Access"
+        ],
+        "technique": [
+          "Exploit Public-Facing Application"
+        ]
+      }
+    },
+    "agent": {
+      "id": "001",
+      "name": "srv-portail-patients",
+      "ip": "10.10.20.10"
+    },
+    "manager": {
+      "name": "wazuh-manager"
+    },
+    "data": {
+      "srcip": "45.155.205.233",
+      "url": "/patients?id=1' OR '1'='1",
+      "id": "200"
+    },
+    "location": "/var/log/auth.log"
+  },
+  {
+    "id": "173365000016.1016",
+    "timestamp": "2026-12-08T09:05:40.000+0100",
+    "rule": {
+      "id": "31103",
+      "level": 7,
+      "description": "SQL injection attempt.",
+      "groups": [
+        "web",
+        "accesslog",
+        "attack",
+        "sql_injection"
+      ],
+      "mitre": {
+        "id": [
+          "T1190"
+        ],
+        "tactic": [
+          "Initial Access"
+        ],
+        "technique": [
+          "Exploit Public-Facing Application"
+        ]
+      }
+    },
+    "agent": {
+      "id": "001",
+      "name": "srv-portail-patients",
+      "ip": "10.10.20.10"
+    },
+    "manager": {
+      "name": "wazuh-manager"
+    },
+    "data": {
+      "srcip": "45.155.205.233",
+      "url": "/patients?id=1' OR '1'='1",
+      "id": "200"
+    },
+    "location": "/var/log/auth.log"
+  },
+  {
+    "id": "173365000017.1017",
+    "timestamp": "2026-12-08T09:10:00.000+0100",
+    "rule": {
+      "id": "60122",
+      "level": 5,
+      "description": "Logon Failure - Unknown user or bad password",
+      "groups": [
+        "windows",
+        "windows_security",
+        "authentication_failed"
+      ],
+      "mitre": {
+        "id": [
+          "T1078",
+          "T1531"
+        ],
+        "tactic": [
+          "Defense Evasion",
+          "Impact"
+        ],
+        "technique": [
+          "Valid Accounts",
+          "Account Access Removal"
+        ]
+      }
+    },
+    "agent": {
+      "id": "002",
+      "name": "dc01",
+      "ip": "10.10.10.5"
+    },
+    "manager": {
+      "name": "wazuh-manager"
+    },
+    "data": {
+      "win": {
+        "eventdata": {
+          "ipAddress": "10.10.30.44",
+          "targetUserName": "adm.backup"
+        }
+      }
+    },
+    "location": "/var/log/auth.log"
+  },
+  {
+    "id": "173365000018.1018",
+    "timestamp": "2026-12-08T09:10:30.000+0100",
+    "rule": {
+      "id": "60122",
+      "level": 5,
+      "description": "Logon Failure - Unknown user or bad password",
+      "groups": [
+        "windows",
+        "windows_security",
+        "authentication_failed"
+      ],
+      "mitre": {
+        "id": [
+          "T1078",
+          "T1531"
+        ],
+        "tactic": [
+          "Defense Evasion",
+          "Impact"
+        ],
+        "technique": [
+          "Valid Accounts",
+          "Account Access Removal"
+        ]
+      }
+    },
+    "agent": {
+      "id": "002",
+      "name": "dc01",
+      "ip": "10.10.10.5"
+    },
+    "manager": {
+      "name": "wazuh-manager"
+    },
+    "data": {
+      "win": {
+        "eventdata": {
+          "ipAddress": "10.10.30.44",
+          "targetUserName": "adm.backup"
+        }
+      }
+    },
+    "location": "/var/log/auth.log"
+  },
+  {
+    "id": "173365000019.1019",
+    "timestamp": "2026-12-08T09:11:00.000+0100",
+    "rule": {
+      "id": "60122",
+      "level": 5,
+      "description": "Logon Failure - Unknown user or bad password",
+      "groups": [
+        "windows",
+        "windows_security",
+        "authentication_failed"
+      ],
+      "mitre": {
+        "id": [
+          "T1078",
+          "T1531"
+        ],
+        "tactic": [
+          "Defense Evasion",
+          "Impact"
+        ],
+        "technique": [
+          "Valid Accounts",
+          "Account Access Removal"
+        ]
+      }
+    },
+    "agent": {
+      "id": "002",
+      "name": "dc01",
+      "ip": "10.10.10.5"
+    },
+    "manager": {
+      "name": "wazuh-manager"
+    },
+    "data": {
+      "win": {
+        "eventdata": {
+          "ipAddress": "10.10.30.44",
+          "targetUserName": "adm.backup"
+        }
+      }
+    },
+    "location": "/var/log/auth.log"
+  },
+  {
+    "id": "173365000020.1020",
+    "timestamp": "2026-12-08T09:11:30.000+0100",
+    "rule": {
+      "id": "60122",
+      "level": 5,
+      "description": "Logon Failure - Unknown user or bad password",
+      "groups": [
+        "windows",
+        "windows_security",
+        "authentication_failed"
+      ],
+      "mitre": {
+        "id": [
+          "T1078",
+          "T1531"
+        ],
+        "tactic": [
+          "Defense Evasion",
+          "Impact"
+        ],
+        "technique": [
+          "Valid Accounts",
+          "Account Access Removal"
+        ]
+      }
+    },
+    "agent": {
+      "id": "002",
+      "name": "dc01",
+      "ip": "10.10.10.5"
+    },
+    "manager": {
+      "name": "wazuh-manager"
+    },
+    "data": {
+      "win": {
+        "eventdata": {
+          "ipAddress": "10.10.30.44",
+          "targetUserName": "adm.backup"
+        }
+      }
+    },
+    "location": "/var/log/auth.log"
+  },
+  {
+    "id": "173365000021.1021",
+    "timestamp": "2026-12-08T09:15:00.000+0100",
+    "rule": {
+      "id": "550",
+      "level": 7,
+      "description": "Integrity checksum changed.",
+      "groups": [
+        "ossec",
+        "syscheck"
+      ],
+      "mitre": {
+        "id": [
+          "T1565.001"
+        ],
+        "tactic": [
+          "Impact"
+        ],
+        "technique": [
+          "Stored Data Manipulation"
+        ]
+      }
+    },
+    "agent": {
+      "id": "003",
+      "name": "srv-dossiers-patients",
+      "ip": "10.10.10.20"
+    },
+    "manager": {
+      "name": "wazuh-manager"
+    },
+    "data": {},
+    "location": "/var/log/auth.log"
+  },
+  {
+    "id": "173365000022.1022",
+    "timestamp": "2026-12-08T09:16:40.000+0100",
+    "rule": {
+      "id": "5402",
+      "level": 3,
+      "description": "Successful sudo to ROOT executed.",
+      "groups": [
+        "syslog",
+        "sudo"
+      ],
+      "mitre": {
+        "id": [
+          "T1548.003"
+        ],
+        "tactic": [
+          "Privilege Escalation",
+          "Defense Evasion"
+        ],
+        "technique": [
+          "Sudo and Sudo Caching"
+        ]
+      }
+    },
+    "agent": {
+      "id": "001",
+      "name": "srv-portail-patients",
+      "ip": "10.10.20.10"
+    },
+    "manager": {
+      "name": "wazuh-manager"
+    },
+    "data": {
+      "dstuser": "root",
+      "srcuser": "deploy"
+    },
+    "location": "/var/log/auth.log"
+  }
+]

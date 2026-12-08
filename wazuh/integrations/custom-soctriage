@@ -1,0 +1,34 @@
+#!/var/ossec/framework/python/bin/python3
+"""Intégration Wazuh -> SOC-Triage AI.
+
+Wazuh appelle ce script pour chaque alerte qui correspond au bloc <integration> :
+  argv[1] = fichier contenant l'alerte JSON
+  argv[2] = <api_key>  (le INGEST_TOKEN de l'API)
+  argv[3] = <hook_url> (ex. http://10.10.40.10:8000/ingest/wazuh)
+
+Installation :
+  cp custom-soctriage /var/ossec/integrations/
+  chown root:wazuh /var/ossec/integrations/custom-soctriage
+  chmod 750 /var/ossec/integrations/custom-soctriage
+"""
+import json
+import sys
+import urllib.request
+
+
+def main() -> None:
+    alert_file, api_key, hook_url = sys.argv[1], sys.argv[2], sys.argv[3]
+    with open(alert_file, encoding="utf-8") as handle:
+        alert = json.load(handle)
+    request = urllib.request.Request(
+        hook_url,
+        data=json.dumps(alert).encode(),
+        method="POST",
+        headers={"Content-Type": "application/json", "X-Ingest-Token": api_key},
+    )
+    with urllib.request.urlopen(request, timeout=10) as response:  # nosemgrep  # URL fixée par la configuration
+        response.read()
+
+
+if __name__ == "__main__":
+    main()
