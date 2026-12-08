@@ -83,9 +83,9 @@ def test_lifecycle_and_rbac(client):
     _ingest(client, _samples())
     admin = _login(client)
     r = client.post("/users", headers=admin,
-                    json={"username": "n1", "password": "Analyste-N1-pass", "role": "analyst_n1"})
+                    json={"username": "analyste1", "password": "Analyste-N1-pass", "role": "analyst_n1"})
     assert r.status_code == 201
-    n1 = _login(client, "n1", "Analyste-N1-pass")
+    n1 = _login(client, "analyste1", "Analyste-N1-pass")
 
     new_incident = next(i for i in client.get("/incidents?status=new", headers=n1).json())
     iid = new_incident["id"]

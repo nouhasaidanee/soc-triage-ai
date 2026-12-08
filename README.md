@@ -5,9 +5,9 @@ Elle transforme le flux brut d'alertes en incidents **corrélés, enrichis (MITR
 scorés et priorisés**, suit leur cycle de vie selon **ISO/IEC 27035** et escalade automatiquement
 les plus graves vers **Shuffle (SOAR)**.
 
-> Problème visé : un SOC reçoit des milliers d'alertes par jour et les vrais incidents sont noyés
-> dans le bruit. SOC-Triage AI regroupe les alertes répétées, calcule un score de risque explicable
-> et met en tête de liste ce qu'un analyste doit traiter en premier.
+Problème visé : un SOC reçoit des milliers d'alertes par jour et les vrais incidents sont noyés
+dans le bruit. SOC-Triage AI regroupe les alertes répétées, calcule un score de risque explicable
+et met en tête de liste ce qu'un analyste doit traiter en premier.
 
 ## Architecture
 
@@ -34,7 +34,7 @@ flowchart LR
 | Corrélation | Alertes de même règle et même source regroupées en un incident sur une fenêtre glissante (Redis) |
 | Enrichissement | Technique et tactique **MITRE ATT&CK** (règle Wazuh, sinon groupe) ; réputation IP via **MISP** |
 | Score de risque | 0-100, explicable ; remplacé par un **Random Forest** ré-entraîné sur les décisions des analystes |
-| Cycle de vie | `new → triaged → in_progress → escalated → resolved → closed` (+ `false_positive`), transitions contrôlées |
+| Cycle de vie | `new -> triaged -> in_progress -> escalated -> resolved -> closed` (+ `false_positive`), transitions contrôlées |
 | RBAC | Rôles `analyst_n1`, `analyst_n2`, `admin`, jetons JWT |
 | Traçabilité | Journal d'audit de chaque action (qui, quoi, quand, commentaire) |
 | Escalade SOAR | Webhook **Shuffle** au-delà du seuil (`ESCALATION_THRESHOLD`) ou sur escalade manuelle |
@@ -48,7 +48,7 @@ stateDiagram-v2
     [*] --> new : alerte Wazuh
     new --> triaged : N1 qualifie
     new --> false_positive : N1
-    new --> escalated : score ≥ seuil (auto)
+    new --> escalated : score >= seuil (auto)
     triaged --> in_progress : N2 prend en charge
     triaged --> escalated : N2
     triaged --> false_positive : N1
@@ -74,13 +74,13 @@ Tant que le modèle n'est pas entraîné, le score de référence est une somme 
 | Facteur | Poids |
 |---|---|
 | Niveau de la règle Wazuh (0-15) | 30 |
-| Tactique ATT&CK la plus grave (Impact, Exfiltration = 1 ; Discovery = 0,4…) | 20 |
+| Tactique ATT&CK la plus grave (Impact, Exfiltration = 1 ; Discovery = 0,4...) | 20 |
 | Nombre d'alertes corrélées (plafonné à 10) | 15 |
 | IP source présente dans MISP | 15 |
 | Criticité de l'actif (1 à 3, `ASSET_CRITICALITY`) | 15 |
 | Source externe (IP publique) | 5 |
 
-Gravité : `critical` ≥ 80, `high` ≥ 60, `medium` ≥ 40, sinon `low`.
+Gravité : `critical` >= 80, `high` >= 60, `medium` >= 40, sinon `low`.
 
 **Boucle de rétroaction** : chaque incident clôturé par un analyste devient un exemple étiqueté
 (faux positif = 0, résolu = 1). `scripts/train_model.py` entraîne alors un Random Forest sur ces
@@ -94,7 +94,7 @@ docker compose up -d --build
 ```
 
 - API et documentation interactive : http://localhost:8000/docs
-- Grafana : http://localhost:3000 (dossier **SOC**, tableau « SOC-Triage AI — Vue d'ensemble »)
+- Grafana : http://localhost:3000 (dossier **SOC**, tableau « SOC-Triage AI - Vue d'ensemble »)
 
 ### Scénario de démonstration
 

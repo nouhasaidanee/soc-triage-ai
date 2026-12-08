@@ -1,6 +1,6 @@
 {
   "uid": "soc-triage-overview",
-  "title": "SOC-Triage AI — Vue d'ensemble",
+  "title": "SOC-Triage AI - Vue d'ensemble",
   "timezone": "browser",
   "schemaVersion": 39,
   "version": 1,
@@ -116,7 +116,7 @@
     {
       "id": 3,
       "type": "stat",
-      "title": "MTTA (min) — prise en charge",
+      "title": "MTTA (min) : prise en charge",
       "datasource": {
         "type": "grafana-postgresql-datasource",
         "uid": "soctriage-pg"
@@ -165,7 +165,7 @@
     {
       "id": 4,
       "type": "stat",
-      "title": "MTTR (min) — résolution",
+      "title": "MTTR (min) : résolution",
       "datasource": {
         "type": "grafana-postgresql-datasource",
         "uid": "soctriage-pg"

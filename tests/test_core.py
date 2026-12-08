@@ -12,7 +12,7 @@ from app.security import (create_token, decode_token, has_permission, hash_passw
 SECRET = "x" * 40
 
 
-# ---------- Sécurité ----------
+# Sécurité
 
 def test_password_hash_roundtrip():
     stored = hash_password("S3cure-Passw0rd!")
@@ -51,7 +51,7 @@ def test_rbac_matrix():
     assert not has_permission("unknown_role", "incident:read")
 
 
-# ---------- Cycle de vie ----------
+# Cycle de vie
 
 def test_valid_transition_returns_permission():
     assert lifecycle.required_permission("new", "triaged") == "incident:qualify"
@@ -70,7 +70,7 @@ def test_unknown_status():
         lifecycle.required_permission("new", "hacked")
 
 
-# ---------- MITRE ----------
+# MITRE
 
 def test_mitre_from_rule():
     alert = {"rule": {"mitre": {"id": ["T1110.001"], "tactic": ["Credential Access"],
@@ -88,7 +88,7 @@ def test_mitre_none():
     assert extract_mitre({"rule": {"groups": ["misc"]}})["source"] == "none"
 
 
-# ---------- Scoring ----------
+# Scoring
 
 def test_external_ip_detection():
     assert is_external_ip("185.220.101.47")
@@ -146,7 +146,7 @@ def test_scorer_with_trained_model(tmp_path):
     assert method == "ml_model" and score > 50
 
 
-# ---------- Corrélation ----------
+# Corrélation
 
 def test_correlation_key_prefers_source_ip():
     assert correlation_key("5760", "1.2.3.4", "web") == "corr:5760:1.2.3.4"

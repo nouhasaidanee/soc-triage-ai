@@ -1,0 +1,2 @@
+# Faux positif : variable vide dans le fichier modèle .env.example (premier commit)
+07985c2284529fb6b1552cf69f25af8392f59612:.env.example:generic-api-key:23

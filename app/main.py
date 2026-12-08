@@ -1,4 +1,4 @@
-"""SOC-Triage AI — API de triage d'incidents augmentée par IA."""
+"""SOC-Triage AI : API de triage d'incidents augmentée par IA."""
 import logging
 from contextlib import asynccontextmanager
 from datetime import datetime, timezone
@@ -70,7 +70,7 @@ bearer = HTTPBearer(auto_error=False)
 SessionDep = Annotated[Session, Depends(db.get_session)]
 
 
-# ---------- Authentification / autorisation ----------
+# Authentification / autorisation
 
 def current_user(credentials: Annotated[HTTPAuthorizationCredentials | None, Depends(bearer)],
                  session: SessionDep) -> User:
@@ -124,7 +124,7 @@ def create_user(body: UserCreate, session: SessionDep,
     return user
 
 
-# ---------- Ingestion des alertes Wazuh ----------
+# Ingestion des alertes Wazuh
 
 @app.post("/ingest/wazuh", response_model=IngestResult)
 def ingest_wazuh(payload: dict | list[dict], background: BackgroundTasks, session: SessionDep,
@@ -160,7 +160,7 @@ def ingest_wazuh(payload: dict | list[dict], background: BackgroundTasks, sessio
                         incidents_updated=updated, escalated=[i.id for i in escalated])
 
 
-# ---------- Incidents ----------
+# Incidents
 
 @app.get("/incidents", response_model=list[IncidentOut])
 def list_incidents(session: SessionDep, _: Annotated[User, Depends(require("incident:read"))],
@@ -238,7 +238,7 @@ def comment(incident_id: int, body: CommentRequest, session: SessionDep,
     return _detail(incident)
 
 
-# ---------- Indicateurs ----------
+# Indicateurs
 
 def _avg_minutes(values: list[tuple[datetime, datetime]]) -> float | None:
     durations = []

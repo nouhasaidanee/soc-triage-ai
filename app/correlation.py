@@ -15,7 +15,7 @@ class Correlator:
         self.window = window_seconds
         self._memory: dict[str, tuple[object, float]] = {}
 
-    # --- repli en mémoire (tests / démo sans Redis) ---
+    # Repli en mémoire quand Redis n'est pas configuré (tests, démo)
     def _mem_get(self, key: str):
         item = self._memory.get(key)
         if item is None or item[1] < time.monotonic():
@@ -26,7 +26,6 @@ class Correlator:
     def _mem_set(self, key: str, value) -> None:
         self._memory[key] = (value, time.monotonic() + self.window)
 
-    # --- API ---
     def get_incident(self, key: str) -> int | None:
         if self.redis is not None:
             value = self.redis.get(f"{key}:incident")
