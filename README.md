@@ -25,7 +25,15 @@ flowchart LR
     DB -->|compte lecture seule| G[Grafana<br/>KPI SOC]
     A[Analystes N1 / N2 / admin<br/>JWT + RBAC] --> API
 ```
+## Démonstration
 
+Tableau de bord Grafana après rejeu du scénario de démonstration (22 alertes corrélées en 6 incidents, force brute SSH escaladée automatiquement) :
+
+![Tableau de bord Grafana](docs/grafana-dashboard.png)
+
+File des incidents triés par score de risque (`GET /incidents`) :
+
+![Incidents dans Swagger](docs/swagger-incidents.png)
 ## Fonctionnalités
 
 | Fonction | Détail |
