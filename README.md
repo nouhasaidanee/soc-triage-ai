@@ -60,12 +60,12 @@ stateDiagram-v2
     resolved --> closed : N2 (retour d'expérience)
 ```
 
-| Permission | analyst_n1 | analyst_n2 | admin |
-|---|:---:|:---:|:---:|
-| Lire les incidents, KPI | ✅ | ✅ | ✅ |
-| Qualifier, commenter, déclarer faux positif | ✅ | ✅ | ✅ |
-| Prendre en charge, escalader, résoudre, clôturer | | ✅ | ✅ |
-| Gérer les utilisateurs | | | ✅ |
+| Action | Analyste N1 | Analyste N2 | Admin |
+|---|---|---|---|
+| Consulter les incidents et les indicateurs | Oui | Oui | Oui |
+| Qualifier un incident, le commenter, le déclarer faux positif | Oui | Oui | Oui |
+| Prendre en charge, escalader, résoudre, clôturer | Non | Oui | Oui |
+| Créer des comptes utilisateurs | Non | Non | Oui |
 
 ## Score de risque
 
