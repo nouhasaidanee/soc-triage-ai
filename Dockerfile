@@ -3,6 +3,11 @@ FROM python:3.12-slim
 ENV PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1
 WORKDIR /app
 
+# Correctifs de sécurité du système (l'image de base peut avoir quelques jours de retard)
+RUN apt-get update \
+    && apt-get upgrade -y \
+    && rm -rf /var/lib/apt/lists/*
+
 # Utilisateur non root (moindre privilège)
 RUN groupadd --system app && useradd --system --gid app --home /app app
 
