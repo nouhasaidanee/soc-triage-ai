@@ -29,11 +29,11 @@ flowchart LR
 
 Tableau de bord Grafana après rejeu du scénario de démonstration (22 alertes corrélées en 6 incidents, force brute SSH escaladée automatiquement) :
 
-![Tableau de bord Grafana](docs/grafana-dashboard.png)
+![Tableau de bord Grafana](grafana-dashboard.png)
 
 File des incidents triés par score de risque (`GET /incidents`) :
 
-![Incidents dans Swagger](docs/swagger-incidents.png)
+![Incidents dans Swagger](swagger-incidents.png)
 ## Fonctionnalités
 
 | Fonction | Détail |
